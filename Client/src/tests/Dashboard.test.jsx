@@ -12,7 +12,7 @@ const students = [
     {
         studentId: 1,
         name: "Test Student",
-        dateOfBirth: "2005-06-15T00:00:00",
+        dateOfBirth: "2005-06-15",
         email: "student@example.com",
         department: "Computer Science",
         yearOfStudy: 3
