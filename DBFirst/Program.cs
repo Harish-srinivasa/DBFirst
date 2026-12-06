@@ -12,9 +12,14 @@ namespace DBFirst
     {
         public static void Main(string[] args)
         {
-            var builder = WebApplication.CreateBuilder(args);
+            var builder = WebApplication.CreateBuilder(args); 
 
-            builder.Services.AddControllers();
+            builder.Services.AddControllers()
+     .AddJsonOptions(options =>
+     {
+         options.JsonSerializerOptions.ReferenceHandler =
+             System.Text.Json.Serialization.ReferenceHandler.IgnoreCycles;
+     });
 
             builder.Services.AddOpenApi();
 
